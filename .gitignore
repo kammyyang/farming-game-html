@@ -1,0 +1,30 @@
+# 作業系統檔案
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE/編輯器檔案
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 暫存檔案
+*.tmp
+*.temp
+*.log
+
+# 測試檔案
+test-*.html
+debug-*.html
+*-test.html
+
+# 備份檔案
+*.bak
+*.backup
+*.orig

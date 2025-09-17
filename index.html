@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌱 小農夫養植遊戲</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- 頂部資訊欄 -->
+        <header class="game-header">
+            <div class="player-info">
+                <span class="money">💰 <span id="player-money">100</span></span>
+                <span class="level">⭐ 等級 <span id="player-level">1</span></span>
+                <span class="exp">📊 經驗 <span id="player-exp">0</span>/100</span>
+            </div>
+            <div class="game-title">🌱 小農夫花園</div>
+            <div class="game-controls">
+                <button id="save-btn" class="control-btn">💾 存檔</button>
+                <button id="reset-btn" class="control-btn">🔄 重置</button>
+            </div>
+        </header>
+
+        <!-- 主遊戲區域 -->
+        <main class="game-main">
+            <!-- 花園區域 -->
+            <section class="garden-section">
+                <h2>🏡 我的花園</h2>
+                <div class="garden-grid" id="garden-grid">
+                    <!-- 6個種植地塊將由JavaScript生成 -->
+                </div>
+                <div class="garden-info">
+                    <p>💡 點擊空地塊種植，點擊成熟植物收穫</p>
+                </div>
+            </section>
+
+            <!-- 商店區域 -->
+            <section class="shop-section">
+                <h2>🏪 種子商店</h2>
+                <div class="seed-inventory" id="seed-inventory">
+                    <!-- 種子選項將由JavaScript生成 -->
+                </div>
+                <div class="shop-recommendation" id="shop-recommendation">
+                    <!-- 推薦種子 -->
+                </div>
+            </section>
+        </main>
+
+        <!-- 統計區域 -->
+        <footer class="stats-section">
+            <div class="stat-item">
+                <span class="stat-label">總收穫:</span>
+                <span id="total-harvests">0</span> 株
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">總收入:</span>
+                <span id="total-earnings">0</span> 金
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">遊戲時間:</span>
+                <span id="play-time">0</span> 分鐘
+            </div>
+        </footer>
+
+        <!-- 通知區域 -->
+        <div class="notification-area" id="notifications"></div>
+
+        <!-- 種植對話框 -->
+        <div id="plant-dialog" class="dialog-overlay" style="display: none;">
+            <div class="dialog-content">
+                <h3>選擇要種植的種子</h3>
+                <div id="plant-seed-options"></div>
+                <button id="cancel-plant" class="dialog-btn cancel">取消</button>
+            </div>
+        </div>
+
+        <!-- 成就通知 -->
+        <div id="achievement-popup" class="achievement-popup" style="display: none;">
+            <div class="achievement-content">
+                <h3>🏆 成就解鎖！</h3>
+                <div id="achievement-details"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
